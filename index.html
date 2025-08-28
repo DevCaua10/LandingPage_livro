@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Caminho das Estrelas - Landing Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .book-cover {
+            transform-style: preserve-3d;
+            perspective: 1000px;
+            transition: all 0.5s ease;
+        }
+        .book-cover:hover {
+            transform: rotateY(10deg) scale(1.03);
+            box-shadow: 15px 15px 30px rgba(0, 0, 0, 0.2);
+        }
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-6 flex justify-between items-center">
+            <div class="flex items-center">
+                <i class="fas fa-book-open text-indigo-600 text-2xl mr-2"></i>
+                <span class="text-xl font-bold text-gray-800">LiteraryPress</span>
+            </div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#about" class="text-gray-600 hover:text-indigo-600 transition">Sobre</a>
+                <a href="#author" class="text-gray-600 hover:text-indigo-600 transition">Autor</a>
+                <a href="#reviews" class="text-gray-600 hover:text-indigo-600 transition">Avaliações</a>
+                <a href="#buy" class="text-gray-600 hover:text-indigo-600 transition">Comprar</a>
+            </nav>
+            <button class="md:hidden text-gray-600">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="py-16 md:py-24 bg-gradient-to-r from-indigo-50 to-purple-50">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-12 md:mb-0 md:pr-12">
+                <span class="inline-block px-3 py-1 bg-indigo-100 text-indigo-600 rounded-full text-sm font-medium mb-4">NOVO LANÇAMENTO</span>
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">O Caminho das <span class="gradient-text">Estrelas</span></h1>
+                <p class="text-lg text-gray-600 mb-8">Uma jornada épica através de reinos esquecidos e destinos entrelaçados. Descubra um mundo onde cada escolha altera o curso da história.</p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#buy" class="bg-indigo-600 hover:bg-indigo-700 text-white px-8 py-3 rounded-lg font-medium text-center transition shadow-lg hover:shadow-xl">Comprar Agora</a>
+                    <a href="#preview" class="border border-indigo-600 text-indigo-600 hover:bg-indigo-50 px-8 py-3 rounded-lg font-medium text-center transition">Ler Amostra</a>
+                </div>
+                <div class="mt-8 flex items-center">
+                    <div class="flex -space-x-2">
+                        <img src="https://randomuser.me/api/portraits/women/32.jpg" class="w-10 h-10 rounded-full border-2 border-white" alt="Leitora">
+                        <img src="https://randomuser.me/api/portraits/men/75.jpg" class="w-10 h-10 rounded-full border-2 border-white" alt="Leitor">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" class="w-10 h-10 rounded-full border-2 border-white" alt="Leitora">
+                    </div>
+                    <div class="ml-4">
+                        <p class="text-gray-600 text-sm"><span class="font-bold">+5.000 leitores</span> já adquiriram este livro</p>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="book-cover floating relative w-64 h-96 md:w-80 md:h-112 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-lg shadow-2xl overflow-hidden">
+                    <div class="absolute inset-0 p-6 flex flex-col justify-between text-white">
+                        <div>
+                            <h3 class="text-xl font-bold">O Caminho das Estrelas</h3>
+                            <p class="text-sm opacity-80">J.R. Carvalho</p>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-xs opacity-70">Prêmio Literário Nacional 2023</p>
+                        </div>
+                    </div>
+                    <div class="absolute bottom-0 right-0 w-16 h-16 bg-yellow-400 flex items-center justify-center text-gray-800 font-bold">
+                        <span>30%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="p-6">
+                    <div class="text-4xl font-bold text-indigo-600 mb-2">4.9</div>
+                    <div class="text-gray-600">Avaliação média</div>
+                    <div class="mt-2 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="text-4xl font-bold text-indigo-600 mb-2">420+</div>
+                    <div class="text-gray-600">Páginas</div>
+                    <div class="mt-2 text-indigo-400">
+                        <i class="fas fa-book"></i>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="text-4xl font-bold text-indigo-600 mb-2">12</div>
+                    <div class="text-gray-600">Capítulos</div>
+                    <div class="mt-2 text-indigo-400">
+                        <i class="fas fa-bookmark"></i>
+                    </div>
+                </div>
+                <div class="p-6">
+                    <div class="text-4xl font-bold text-indigo-600 mb-2">#1</div>
+                    <div class="text-gray-600">Bestseller</div>
+                    <div class="mt-2 text-indigo-400">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Sobre o Livro</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto"></div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-12">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Uma jornada que mudará sua perspectiva</h3>
+                    <p class="text-gray-600 mb-6">Em "O Caminho das Estrelas", acompanhamos a trajetória de Elara, uma jovem cartógrafa que descobre que os mapas que cria têm o poder de alterar a realidade. Quando seu vilarejo é ameaçado por forças sombrias, ela embarca em uma missão para encontrar o lendário Atlas Celeste, um artefato capaz de reescrever o destino.</p>
+                    <p class="text-gray-600 mb-6">Através de paisagens deslumbrantes e encontros inesperados, a narrativa explora temas de identidade, escolha e o poder da imaginação humana.</p>
+                    <div class="bg-indigo-50 p-6 rounded-lg border-l-4 border-indigo-600">
+                        <p class="text-gray-700 italic">"Não são as estrelas que guiam nosso caminho, mas a luz que carregamos dentro de nós."</p>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <div class="bg-white p-8 rounded-xl shadow-lg">
+                        <h4 class="text-xl font-bold text-gray-800 mb-4">O que você encontrará:</h4>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-indigo-600 mt-1 mr-3"></i>
+                                <span class="text-gray-600">Um sistema de magia único baseado em cartografia e astronomia</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-indigo-600 mt-1 mr-3"></i>
+                                <span class="text-gray-600">Personagens complexos com motivações profundas</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-indigo-600 mt-1 mr-3"></i>
+                                <span class="text-gray-600">Mundos ricamente construídos com culturas distintas</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-indigo-600 mt-1 mr-3"></i>
+                                <span class="text-gray-600">Reviravoltas que desafiam expectativas</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-indigo-600 mt-1 mr-3"></i>
+                                <span class="text-gray-600">Uma narrativa que equilibra ação e reflexão</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Author Section -->
+    <section id="author" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Sobre o Autor</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto"></div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-8 md:mb-0 flex justify-center">
+                    <div class="w-64 h-64 rounded-full overflow-hidden border-4 border-indigo-100 shadow-lg">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="J.R. Carvalho" class="w-full h-full object-cover">
+                    </div>
+                </div>
+                <div class="md:w-2/3 md:pl-12">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-2">J.R. Carvalho</h3>
+                    <p class="text-indigo-600 mb-6">Autor premiado e contador de histórias</p>
+                    <p class="text-gray-600 mb-6">Formado em Literatura pela Universidade de São Paulo, J.R. Carvalho começou sua carreira como roteirista antes de se dedicar à literatura. Seu estilo narrativo único, que combina elementos de fantasia com profundidade psicológica, rendeu-lhe diversos prêmios literários.</p>
+                    <p class="text-gray-600 mb-6">"O Caminho das Estrelas" é seu quinto romance e o primeiro de uma trilogia planejada. Carvalho afirma que a inspiração veio de suas viagens pelo mundo e de seu fascínio por mapas antigos.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-500 hover:text-indigo-600 transition">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-indigo-600 transition">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-500 hover:text-indigo-600 transition">
+                            <i class="fab fa-goodreads text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">O que os leitores dizem</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-md">
+                    <div class="flex mb-4 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"Uma narrativa que te transporta desde as primeiras páginas. A construção de mundo é impecável e os personagens ficam marcados na memória."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/43.jpg" class="w-12 h-12 rounded-full mr-4" alt="Ana Lúcia">
+                        <div>
+                            <h4 class="font-bold text-gray-800">Ana Lúcia</h4>
+                            <p class="text-sm text-gray-500">Crítica literária</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md">
+                    <div class="flex mb-4 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"Raramente me pego relendo livros, mas este foi diferente. Cada releitura revela novas camadas de significado. Simplesmente brilhante!"</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/men/65.jpg" class="w-12 h-12 rounded-full mr-4" alt="Carlos Eduardo">
+                        <div>
+                            <h4 class="font-bold text-gray-800">Carlos Eduardo</h4>
+                            <p class="text-sm text-gray-500">Leitor ávido</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-md">
+                    <div class="flex mb-4 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"A forma como o autor entrelaça mitologia e ciência é fascinante. Um dos melhores livros de fantasia que li nos últimos anos."</p>
+                    <div class="flex items-center">
+                        <img src="https://randomuser.me/api/portraits/women/28.jpg" class="w-12 h-12 rounded-full mr-4" alt="Mariana">
+                        <div>
+                            <h4 class="font-bold text-gray-800">Mariana</h4>
+                            <p class="text-sm text-gray-500">Bookstagrammer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Preview Section -->
+    <section id="preview" class="py-16 bg-indigo-600 text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Leia uma amostra</h2>
+                <div class="w-20 h-1 bg-white mx-auto"></div>
+            </div>
+            <div class="max-w-3xl mx-auto bg-white bg-opacity-10 p-8 rounded-xl backdrop-blur-sm">
+                <p class="mb-6 italic">"O mapa tremulava em suas mãos, não pelo vento, mas pela estranha energia que parecia emanar das linhas traçadas no pergaminho. Elara sabia, com uma certeza que ia além da razão, que aquelas não eram meras representações de lugares, mas portais para realidades alternativas."</p>
+                <p class="mb-6">O primeiro capítulo apresenta Elara em seu vilarejo natal, onde ela trabalha como cartógrafa. Uma série de eventos estranhos a levam a descobrir seu dom único e a tomar a decisão que mudará seu destino para sempre.</p>
+                <div class="text-center mt-8">
+                    <button class="bg-white text-indigo-600 hover:bg-gray-100 px-8 py-3 rounded-lg font-medium transition shadow-lg">Baixar Amostra Grátis (PDF)</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Buy Section -->
+    <section id="buy" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Adquira seu exemplar</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="border border-gray-200 rounded-xl p-8 hover:border-indigo-300 hover:shadow-lg transition">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Edição Padrão</h3>
+                    <div class="text-4xl font-bold text-indigo-600 mb-6">R$ 49,90</div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-indigo-600 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Capa dura</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-indigo-600 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Ilustrações em preto e branco</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-indigo-600 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Entrega em 5 dias úteis</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-indigo-600 hover:bg-indigo-700 text-white py-3 rounded-lg font-medium transition">Comprar Agora</button>
+                </div>
+                <div class="border-2 border-indigo-600 rounded-xl p-8 shadow-lg relative">
+                    <div class="absolute top-0 right-0 bg-indigo-600 text-white px-4 py-1 rounded-bl-lg rounded-tr-lg text-sm font-medium">MAIS POPULAR</div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Edição Especial</h3>
+                    <div class="text-4xl font-bold text-indigo-600 mb-6">R$ 79,90</div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-indigo-600 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Capa dura premium</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-indigo-600 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Ilustrações coloridas</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-indigo-600 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Mapa do mundo expandido</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-indigo-600 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Entrega expressa em 2 dias</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-indigo-600 hover:bg-indigo-700 text-white py-3 rounded-lg font-medium transition">Comprar Agora</button>
+                </div>
+                <div class="border border-gray-200 rounded-xl p-8 hover:border-indigo-300 hover:shadow-lg transition">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Colecionador</h3>
+                    <div class="text-4xl font-bold text-indigo-600 mb-6">R$ 129,90</div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-indigo-600 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Caixa especial</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-indigo-600 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Livro assinado pelo autor</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-indigo-600 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Arte conceitual exclusiva</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-indigo-600 mt-1 mr-3"></i>
+                            <span class="text-gray-600">Entrega no mesmo dia (SP capital)</span>
+                        </li>
+                    </ul>
+                    <button class="w-full bg-indigo-600 hover:bg-indigo-700 text-white py-3 rounded-lg font-medium transition">Comprar Agora</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4 max-w-3xl">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">Perguntas Frequentes</h2>
+                <div class="w-20 h-1 bg-indigo-600 mx-auto"></div>
+            </div>
+            <div class="space-y-4">
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-6 bg-white hover:bg-gray-50 transition">
+                        <h3 class="text-lg font-medium text-gray-800 text-left">O livro será lançado em formato digital?</h3>
+                        <i class="fas fa-chevron-down text-indigo-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 bg-white">
+                        <p class="text-gray-600">Sim! Estamos trabalhando na versão eBook que estará disponível em todas as principais plataformas digitais a partir do próximo mês. Assine nossa newsletter para ser notificado sobre o lançamento.</p>
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-6 bg-white hover:bg-gray-50 transition">
+                        <h3 class="text-lg font-medium text-gray-800 text-left">Haverá eventos de lançamento com o autor?</h3>
+                        <i class="fas fa-chevron-down text-indigo-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 bg-white">
+                        <p class="text-gray-600">J.R. Carvalho fará uma turnê de lançamento por 5 capitais brasileiras no próximo trimestre. As datas e locais serão anunciados em nossas redes sociais com antecedência. A edição especial do livro estará disponível para compra e autógrafo em todos os eventos.</p>
+                    </div>
+                </div>
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-toggle w-full flex justify-between items-center p-6 bg-white hover:bg-gray-50 transition">
+                        <h3 class="text-lg font-medium text-gray-800 text-left">É possível adquirir o livro fora do Brasil?</h3>
+                        <i class="fas fa-chevron-down text-indigo-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 bg-white">
+                        <p class="text-gray-600">Atualmente enviamos para todo o território nacional. Para compras internacionais, recomendamos aguardar o lançamento nas livrarias locais ou da versão digital. Estamos trabalhando com distribuidores internacionais e em breve teremos mais informações.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-16 bg-indigo-700 text-white">
+        <div class="container mx-auto px-4 max-w-4xl text-center">
+            <h2 class="text-3xl font-bold mb-6">Junte-se à nossa comunidade literária</h2>
+            <p class="text-xl opacity-90 mb-8">Receba atualizações sobre lançamentos, eventos exclusivos e conteúdos especiais.</p>
+            <form class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+                <input type="email" placeholder="Seu melhor e-mail" class="flex-grow px-4 py-3 rounded-lg text-gray-800 focus:outline-none focus:ring-2 focus:ring-indigo-400">
+                <button type="submit" class="bg-white text-indigo-700 hover:bg-gray-100 px-6 py-3 rounded-lg font-medium transition shadow-md">Assinar</button>
+            </form>
+            <p class="text-sm opacity-70 mt-4">Respeitamos sua privacidade. Você pode cancelar a assinatura a qualquer momento.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-book-open text-indigo-500 text-2xl mr-2"></i>
+                        <span class="text-xl font-bold text-white">LiteraryPress</span>
+                    </div>
+                    <p class="mb-4">Editora dedicada a trazer as melhores histórias para leitores apaixonados.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-medium mb-4">Links Úteis</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-white transition">Política de Privacidade</a></li>
+                        <li><a href="#" class="hover:text-white transition">Termos de Serviço</a></li>
+                        <li><a href="#" class="hover:text-white transition">Trocas e Devoluções</a></li>
+                        <li><a href="#" class="hover:text-white transition">Dúvidas Frequentes</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-medium mb-4">Contato</h4>
+                    <ul class="space-y-2">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-indigo-500"></i>
+                            <span>Av. Paulista, 1000 - São Paulo/SP</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-phone-alt mt-1 mr-3 text-indigo-500"></i>
+                            <span>(11) 1234-5678</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-envelope mt-1 mr-3 text-indigo-500"></i>
+                            <span>contato@literarypress.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-medium mb-4">Horário de Atendimento</h4>
+                    <p class="mb-2">Segunda a Sexta: 9h às 18h</p>
+                    <p>Sábado: 9h às 13h</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center">
+                <p>&copy; 2023 LiteraryPress. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ toggle functionality
+        document.querySelectorAll('.faq-toggle').forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                content.classList.toggle('hidden');
+                icon.classList.toggle('rotate-180');
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
